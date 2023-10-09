@@ -1,5 +1,12 @@
 # MBL GERN 2023 - index page
 
+[Gene Regulatory Networks Advanced Training and Research Course](https://www.mbl.edu/education/advanced-research-training-courses/course-offerings/gene-regulatory-networks-development) at [MBL](http://www.mbl.edu).
+
+Course Directors:
+
+Veronica Hinman, CMU, hinman@cmu.edu
+C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
+
 ## Schedule matrix
 
 Date | Day | Morning Seminar 9:30am-11.00am | Fishbowl Q&A: 11-noon | Afternoon Seminar: 2-3:30 | Afternoon Work: 3:30-6 | Evening: 7:30pm
