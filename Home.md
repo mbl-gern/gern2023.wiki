@@ -9,6 +9,7 @@ Course Directors:
 
 Course Faculty:
 * William Longabaugh (Institute for Systems Biology)
+* Scott Barolo (U. Michigan)
 * Doug Erwin (Smithsonian)
 * Paola Oliveri (University College London)
 * Mark Rebeiz (University of Pittsburgh)
