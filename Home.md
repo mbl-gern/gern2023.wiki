@@ -4,8 +4,24 @@
 
 Course Directors:
 
-Veronica Hinman, CMU, hinman@cmu.edu
-C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
+* Veronica Hinman, CMU, hinman@cmu.edu
+* C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
+
+## Locations
+
+Morning sessions will be in Candle House 104/105.
+
+After lunch, we will move to the Bay Paul Room, 2nd Floor Library, Lillie.
+
+Unless otherwise indicated, evening sessions will be in the Bay Paul Room.
+
+Our break room (with refrigerator etc.) is Lillie 228.
+
+## Course content and communications
+
+Please use the GERN slack; ask Titus if you need an invite link!
+
+There a dropbox link posted in Slack; we will be uploading presentations etc there.
 
 ## Schedule matrix
 
