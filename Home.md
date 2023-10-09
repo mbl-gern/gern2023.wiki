@@ -7,6 +7,14 @@ Course Directors:
 * Veronica Hinman, CMU, hinman@cmu.edu
 * C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
 
+## Local information
+
+For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the MBL App which is available for [Apple](https://apps.apple.com/us/app/mbl-mobile/id1110899103) and [Android](https://play.google.com/store/apps/details?id=edu.mbl.m) devices.
+
+**Emergency phone numbers**  
+- 911; x7911 (from MBL phones)
+- 508-289-7217 (security); x7217 (security from MBL phones) 
+
 ## Locations
 
 Morning sessions will be in Candle House 104/105.
@@ -41,3 +49,8 @@ Oct 17 | 2nd Tuesday | Streit: TBD |   | Martik: Neural Crest and GRNs | Studen
 Oct 18 | 2nd Wednesday | Wunderlich: Modeling AP patterning |   | Briscoe: Morphogen Gradients/GRN logic response to gradients | Student work on projects | Student work on projects
 Oct 19 | 2nd Thursday | Rogers: GRN neural crest |   | Student Presentations | Student Presentations | Marianne Bronner lecture at DBSUMI
 
+## More course information and details
+
+### Code of Conduct and Accessibility
+- We operate under a [Code of Conduct](Code-of-Conduct), and expect cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
+- Questions? Concerns? Please contact Amy Willis or Titus Brown or MBL’s Equal Employment Opportunity Coordinator at 508-289-7378 / [eeo@mbl.edu](mailto:eeo@mbl.edu) immediately.
