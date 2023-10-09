@@ -4,7 +4,7 @@
 
 Course Directors:
 
-* Veronica Hinman, CMU, hinman@cmu.edu
+* Veronica Hinman, CMU, veronica@cmu.edu
 * C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
 
 ## Local information
