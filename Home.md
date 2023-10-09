@@ -7,6 +7,28 @@ Course Directors:
 * Veronica Hinman, CMU, veronica@cmu.edu
 * C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
 
+Course Faculty:
+* William Longabaugh (Institute for Systems Biology)
+* Doug Erwin (Smithsonian)
+* Paola Oliveri (University College London)
+* Mark Rebeiz (University of Pittsburgh)
+* Sarah Tulin (Canisius University)
+* Leslie Babonis (Cornell)
+* Nipam Patel (Marine Biological Laboratory)
+* Hui-Chun (Grace) Lu (University College London)
+* Roberto Feuda (University of Leicester)
+* Andrea Streit (King's College London)
+* Megan Martik (UC Berkeley)
+* Zeba Wunderlich (Boston University)
+* James Briscoe (Crick Institute)
+* Crystal Rogers (UC Davis)
+
+TAs:
+* Mohammed Abuelanin (UC Davis)
+* Anneliek ter Horst (UC Davis)
+* Annie Meyer (CMU)
+* Gavin Rice (U. Pittsburgh)
+
 ## Land acknowledgement
 
 The Marine Biological Laboratory acknowledges that it is located on the traditional and sacred land of the Wampanoag people, whose history, language, traditional ways of life, and culture continue to influence this community. This land acknowledgement is an intentional act to counter the erasure of indigenous people and to demonstrate respect for their sovereign rights.
@@ -39,13 +61,13 @@ There a dropbox link posted in Slack; we will be uploading presentations etc the
 
 Date | Day | Morning Seminar 9:30am-11.00am | Fishbowl Q&A: 11-noon | Afternoon Seminar: 2-3:30 | Afternoon Work: 3:30-6 | Evening: 7:30pm
 -- | -- | -- | -- | -- | -- | --
-  |   | Candle House 104/105 |   | Bay Paul Room (2nd floor Lillie) |   |  
+| - | - | Candle House 104/105 |   | Bay Paul Room (2nd floor Lillie) |   |  
 Oct 8 | 1st Sunday | - |   | - | - | Opening reception @ MBL Club (7pm onwards)
 Oct 9 | 1st Monday | Hinman: GRN overview, networks, modularity, subcircuits |   | Baralo: CRES | Brown/Longabaugh/TAs: Set up computers, introduction to course management. | Student Poster session / Swope
 Oct 10 | 1st Tuesday | Barolo: Design Features of CRE |   | Bill: Introduction to Biotapestry/other software | Longabaugh/Brown: Approaches to Boolean modeling/modeling. Hand out modeling problems | Student Poster session / Swope
 Oct 11 | 1st Wednesday | Erwin: GRN evolution |   | Hinman: GRNs in echinoderm development and Evolution | Students work on problems | Panel Discussion: Experimental Approaches to Solving GRNS
 Oct 12 | 1st Thursday | Oliveri: GRNs and Development/ Cis-regulatory basis of GRNs/? Principles of Development |   | Rebeiz: GRN talk. Dros | Students work on problems | Barolo. Experimental Approaches to Cis-regulatory Analysis
-Oct 13 | 1st Friday | Sarah Tulin: Inferring GRNS |   | Erwin: Evolution of Bilatrian body plan | Student work on problems. | Rebeiz: introduce GenePalette
+Oct 13 | 1st Friday | Sarah Tulin: Inferring GRNS |   | Erwin: Evolution of Bilaterian body plan | Student work on problems. | Rebeiz: introduce GenePalette
 Oct 14 | 1st Saturday | Babonis: GRNs and Novelty |   | Patel: Comparative GRN in Arthropods | Student Presentations | Student presentations
 Oct 15 | 2nd Sunday | (day off) |   | - | - | -
 Oct 16 | 2nd Monday | Hui-Chun Lu: High throughput Seq and inferring GRNs |   | Feuda | Student work on projects | Hui-Chun Lu.  Experimental Approaches for high throughput Sequencing for GRNS
