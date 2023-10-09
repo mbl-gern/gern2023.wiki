@@ -7,6 +7,10 @@ Course Directors:
 * Veronica Hinman, CMU, veronica@cmu.edu
 * C. Titus Brown, UC Davis, ctbrown@ucdavis.edu
 
+## Land acknowledgement
+
+The Marine Biological Laboratory acknowledges that it is located on the traditional and sacred land of the Wampanoag people, whose history, language, traditional ways of life, and culture continue to influence this community. This land acknowledgement is an intentional act to counter the erasure of indigenous people and to demonstrate respect for their sovereign rights.
+
 ## Local information
 
 For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the MBL App which is available for [Apple](https://apps.apple.com/us/app/mbl-mobile/id1110899103) and [Android](https://play.google.com/store/apps/details?id=edu.mbl.m) devices.
