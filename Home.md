@@ -54,3 +54,40 @@ Oct 19 | 2nd Thursday | Rogers: GRN neural crest |   | Student Presentations | 
 ### Code of Conduct and Accessibility
 - We operate under a [Code of Conduct](Code-of-Conduct), and expect cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
 - Questions? Concerns? Please contact Amy Willis or Titus Brown or MBL’s Equal Employment Opportunity Coordinator at 508-289-7378 / [eeo@mbl.edu](mailto:eeo@mbl.edu) immediately.
+
+### Please join faculty for lunch and dinner!
+
+We are here to interact with you!
+
+### Alcohol policy
+
+All alcohol on campus should be consumed only at GERN events (Lillie 228, MBL Club, Crane House, etc.)
+
+Please, no open containers on the streets!
+
+### Coffee, snacks and drinks
+
+Let Titus or the TAs know about any preferences you may have regarding snacks or drinks!
+
+### Shopping etc.
+
+The Woods Hole Market is immediately adjacent, and is small but mighty. It closes fairly early (6pm?)
+
+We will be going to Falmouth regularly, so if you need something from a market or a pharmacy, please let us know.
+
+### Things to do in Woods Hole
+
+Visit Pie in the Sky!
+
+There are various bars and restaurants... opening status unclear :)
+
+Lots of places to wander around open ocean!
+
+The Shining Sea Bike Path is a bike path that goes all the way up to Falmouth and beyond. Check it out!
+
+The Nobska Lighthouse is a lovely walk / run.
+
+Bike rentals are available!
+
+![](https://hackmd.io/_uploads/S1gTidb-6.jpg)
+
