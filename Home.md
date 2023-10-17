@@ -71,13 +71,10 @@ Oct 12 | 1st Thursday | Rebeiz: GRN talk. Dros |   | Rebeiz: GRN talk. Dros | S
 Oct 13 | 1st Friday | Sarah Tulin: Inferring GRNS |   | Erwin: Evolution of Bilaterian body plan | Rebeiz: introduce GenePalette | Falmouth Forum Lecture in Lillie/Clapp Auditorium: Geraldine Brooks. (Get there early!)
 Oct 14 | 1st Saturday | Babonis: GRNs and Novelty |   | Patel: Comparative GRN in Arthropods | Student Presentations | Student presentations
 Oct 15 | 2nd Sunday | (day off) |   | - | - | -
-Oct 16 | 2nd Monday | Hui-Chun Lu: High throughput Seq and inferring GRNs |   | Feuda: The evolution of neurogenic gene regulatory networks | Student work on projects | Poster session
-Oct 17 | 2nd Tuesday | Streit: Sensory Placodes and GRNs |   | Martik: Neural Crest and GRNs | Student work on projects | Panel Discussion: Experimental Approaches for high throughput Sequencing for GRNS
-Oct 18 | 2nd Wednesday | Wunderlich: Modeling AP patterning |   | Briscoe: Morphogen Gradients/GRN logic response to gradients | Student work on projects | Marianne Bronner lecture at DBSUMI (7-8pm, Lillie Auditorium); DBSUMI afterparty + poster session (Swope)
-Oct 19 | 2nd Thursday | Rogers: GRN neural crest |   | Student Presentations | Student Presentations; retrospective | Fare-thee-well
-
-
-
+Oct 16 | 2nd Monday | Hui-Chun (Grace) Lu: High throughput Seq and inferring GRNs |   | Feuda: The evolution of neurogenic gene regulatory networks | Student work on projects | Poster session + ice cream & pie social / Swope (7-9pm)
+Oct 17 | 2nd Tuesday | Streit: Sensory Placodes and GRNs |   | Martik: Neural Crest and GRNs | Student work on projects | Ethics discussion; publishing discussion.
+Oct 18 | 2nd Wednesday | Wunderlich: Modeling AP patterning |   | Briscoe: Morphogen Gradients/GRN logic response to gradients | Oliveri: GRNs for regeneration; student work on projects. | Marianne Bronner lecture at DBSUMI (7-8pm, Lillie Auditorium); DBSUMI afterparty + poster session (Swope)
+Oct 19 | 2nd Thursday | Rogers: GRN neural crest |   | Student Presentations | Student Presentations; course retrospective. | Fare-thee-well and graduation
 
 ## More course information and details
 
